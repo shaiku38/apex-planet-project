@@ -1,0 +1,10 @@
+Flask
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic
+python-dotenv
+pytest
+httpx
+passlib[bcrypt]
